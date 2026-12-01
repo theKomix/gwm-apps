@@ -26,7 +26,10 @@ APPS = {
     "gwm-install": "gwm-install-v",
     "offroad": "offroad-v",
     "offroad-lite": "offroad-lite-v",
+    "cockpit": "cockpit-v",
 }
+# у этих приложений нет страницы в витрине: обновляется только ячейка версии в README.md
+NO_PAGE = {"cockpit"}
 
 
 def releases():
@@ -147,8 +150,9 @@ def main():
             lost += [f"{r['tag_name']}: {a['name']}{ext}" for a in apks(r) for ext in (".sha256", ".sig") if a["name"] + ext not in names]
         if lost:
             raise SystemExit("нет файла суммы или подписи у релиза: " + ", ".join(lost))
-        page = ROOT / folder / "README.md"
-        write(page, replace(page.read_text(), "<!-- versions -->", "<!-- /versions -->", page_block(folder, prefix, rels)))
+        if folder not in NO_PAGE:
+            page = ROOT / folder / "README.md"
+            write(page, replace(page.read_text(), "<!-- versions -->", "<!-- /versions -->", page_block(folder, prefix, rels)))
         v = rels[0]["tag_name"][len(prefix):]
         cell = f" [{v}]({rels[0]['html_url']}) "
         rtext = replace(rtext, f"<!-- v:{folder} -->", "<!-- /v -->", cell)
