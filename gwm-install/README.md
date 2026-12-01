@@ -280,11 +280,22 @@ Tank 300: работают. Пока на ГУ включён «peripheral», ф
 ## Версии
 
 <!-- versions -->
-Актуальная версия — **0.4.2** от 01.12.2026: [gwm-install-hu-0.4.2.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.2/gwm-install-hu-0.4.2.apk), [gwm-install-lite-0.4.2.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.2/gwm-install-lite-0.4.2.apk), [gwm-install-phone-0.4.2.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.2/gwm-install-phone-0.4.2.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/gwm-install-v0.4.2).
+Актуальная версия — **0.4.3** от 01.12.2026: [gwm-install-hu-0.4.3.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.3/gwm-install-hu-0.4.3.apk), [gwm-install-lite-0.4.3.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.3/gwm-install-lite-0.4.3.apk), [gwm-install-phone-0.4.3.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.3/gwm-install-phone-0.4.3.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/gwm-install-v0.4.3).
+
+- Клиент видит обновление Кокпита. Раньше «Каталог gwm-apps» молчал, если на ГУ стояла `1.0.0rc6`, а в витрине лежала `1.0.0`. Теперь в списке «Обновления» появляется строка «Кокпит 1.0.0rc6 → 1.0.0» с кнопкой «Обновить», и «Обновить все» тоже ставит Кокпит.
+- Кокпит обновляется так же, как остальные приложения. На время обновления он перезапускает свой приёмник, и клиент ждёт его до двух минут, а затем показывает «Менеджер обновлён».
+- Прежняя карточка «Кокпит · обновляется отдельно» убрана.
+
+Предыдущие версии:
+
+<details>
+<summary>0.4.2 от 01.12.2026</summary>
 
 - На главном экране внизу написано «GWM Install 0.4.2». На экране ГУ внизу стоит строка «Клиент 0.4.2 · на ГУ Кокпит 1.0.0rc6» или «на ГУ GWM Install 0.4.1»: сразу видно, какие версии стоят на телефоне и на ГУ.
 
-Предыдущие версии:
+[gwm-install-hu-0.4.2.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.2/gwm-install-hu-0.4.2.apk), [gwm-install-lite-0.4.2.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.2/gwm-install-lite-0.4.2.apk), [gwm-install-phone-0.4.2.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.2/gwm-install-phone-0.4.2.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/gwm-install-v0.4.2).
+
+</details>
 
 <details>
 <summary>0.4.1 от 01.12.2026</summary>
