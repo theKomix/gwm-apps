@@ -280,13 +280,22 @@ Tank 300: работают. Пока на ГУ включён «peripheral», ф
 ## Версии
 
 <!-- versions -->
-Актуальная версия — **0.4.1** от 01.12.2026: [gwm-install-hu-0.4.1.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.1/gwm-install-hu-0.4.1.apk), [gwm-install-lite-0.4.1.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.1/gwm-install-lite-0.4.1.apk), [gwm-install-phone-0.4.1.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.1/gwm-install-phone-0.4.1.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/gwm-install-v0.4.1).
+Актуальная версия — **0.4.2** от 01.12.2026: [gwm-install-hu-0.4.2.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.2/gwm-install-hu-0.4.2.apk), [gwm-install-lite-0.4.2.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.2/gwm-install-lite-0.4.2.apk), [gwm-install-phone-0.4.2.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.2/gwm-install-phone-0.4.2.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/gwm-install-v0.4.2).
+
+- На главном экране внизу написано «GWM Install 0.4.2». На экране ГУ внизу стоит строка «Клиент 0.4.2 · на ГУ Кокпит 1.0.0rc6» или «на ГУ GWM Install 0.4.1»: сразу видно, какие версии стоят на телефоне и на ГУ.
+
+Предыдущие версии:
+
+<details>
+<summary>0.4.1 от 01.12.2026</summary>
 
 - Кнопка «Купить» на экране «Лицензия» открывает страницу покупки на cockpit-auto.ru. Код ГУ подставляется, почту и согласие с офертой покупатель вводит на сайте. Если Кокпит сообщает модель автомобиля, она тоже подставляется в форму.
 - После оплаты ключ приходит на ГУ сам. Клиент спрашивает сайт, пока экран «Лицензия» открыт: «Ждём оплату», «Оплата принята, ключ готовится», затем отправляет готовый ключ на ГУ, и экран показывает «Принято». Копировать ключ не нужно. Кнопка «Проверить оплату» запускает опрос заново. На сайт уходит только код ГУ.
 - Ссылки на оферту, лицензионное соглашение, политику обработки персональных данных и согласие ведут на страницы cockpit-auto.ru.
 
-Предыдущие версии:
+[gwm-install-hu-0.4.1.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.1/gwm-install-hu-0.4.1.apk), [gwm-install-lite-0.4.1.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.1/gwm-install-lite-0.4.1.apk), [gwm-install-phone-0.4.1.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.1/gwm-install-phone-0.4.1.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/gwm-install-v0.4.1).
+
+</details>
 
 <details>
 <summary>0.4.0 от 30.11.2026</summary>
