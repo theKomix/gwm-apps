@@ -14,7 +14,7 @@
 | [Внедорожье](offroad/README.md) | <!-- v:offroad --> [0.1.4](https://github.com/theKomix/gwm-apps/releases/tag/offroad-v0.1.4) <!-- /v --> | Виджет для прошивки GWM-club: кнопки автовключения парктроника и камеры по повороту, данные шин и режимы движения |
 | [Внедорожье Lite](offroad-lite/README.md) | <!-- v:offroad-lite --> [0.1.4](https://github.com/theKomix/gwm-apps/releases/tag/offroad-lite-v0.1.4) <!-- /v --> | Те же две кнопки, компас, тангаж и крен в отдельном окне, для штатной прошивки |
 | [Кокпит](https://cockpit-auto.ru) | <!-- v:cockpit --> [1.2.0](https://github.com/theKomix/gwm-apps/releases/tag/cockpit-v1.2.0) <!-- /v --> | Всё для ГУ в одном приложении: сплит, сценарии комфорта, «Бездорожье», выбор источника GPS, установка приложений с телефона. Пробный период 7 дней, дальше по лицензии; описание и покупка на сайте |
-| [Кокпит для телефона](https://cockpit-auto.ru/phone.html) | <!-- v:cockpit-phone --> [1.2.0](https://github.com/theKomix/gwm-apps/releases/tag/cockpit-phone-v1.2.0) <!-- /v --> | Парное приложение для Android: уведомления телефона на экране ГУ, позиция телефона для ГУ, ввод текста на ГУ с клавиатуры телефона, установка приложений и обновление Кокпита |
+| [Кокпит для телефона](https://cockpit-auto.ru/phone.html) | <!-- v:cockpit-phone --> [1.2.1](https://github.com/theKomix/gwm-apps/releases/tag/cockpit-phone-v1.2.1) <!-- /v --> | Парное приложение для Android: уведомления телефона на экране ГУ, позиция телефона для ГУ, ввод текста на ГУ с клавиатуры телефона, установка приложений и обновление Кокпита |
 
 ## Общее для всех
 
