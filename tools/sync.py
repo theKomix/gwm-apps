@@ -27,9 +27,10 @@ APPS = {
     "offroad": "offroad-v",
     "offroad-lite": "offroad-lite-v",
     "cockpit": "cockpit-v",
+    "cockpit-phone": "cockpit-phone-v",
 }
 # у этих приложений нет страницы в витрине: обновляется только ячейка версии в README.md
-NO_PAGE = {"cockpit"}
+NO_PAGE = {"cockpit", "cockpit-phone"}
 
 
 def releases():

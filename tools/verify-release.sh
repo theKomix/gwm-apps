@@ -58,7 +58,8 @@ case "$TAG" in
   offroad-lite-v*) APP=offroad-lite; VER="${TAG#offroad-lite-v}"; PREFIX="offroad-lite-v" ;;
   offroad-v*)     APP=offroad;     VER="${TAG#offroad-v}";     PREFIX="offroad-v" ;;
   cockpit-v*)     APP=cockpit;     VER="${TAG#cockpit-v}";     PREFIX="cockpit-v" ;;
-  *) echo "Тег $TAG не похож на <приложение>-v<версия> (dimmer, tboxrules, comfort, gwm-install, offroad, offroad-lite, cockpit)" >&2; exit 2 ;;
+  cockpit-phone-v*) APP=cockpit-phone; VER="${TAG#cockpit-phone-v}"; PREFIX="cockpit-phone-v" ;;
+  *) echo "Тег $TAG не похож на <приложение>-v<версия> (dimmer, tboxrules, comfort, gwm-install, offroad, offroad-lite, cockpit, cockpit-phone)" >&2; exit 2 ;;
 esac
 
 for t in gh openssl shasum python3 base64; do
@@ -137,6 +138,8 @@ pkg_expected() {  # $1 = имя APK
       *-phone-*|*-lite-*) echo com.tank300.installer ;;
       *) echo "" ;;
     esac
+  elif [ "$APP" = "cockpit-phone" ]; then
+    echo com.komix.cockpit.phone   # приложение для телефона: в catalog.json его нет, чтобы каталог GWM Install не предлагал его ГУ
   else
     python3 -I -c 'import json,sys; print(json.load(open(sys.argv[1]))[sys.argv[2]]["package"])' "$ROOT/catalog.json" "$APP" 2>/dev/null
   fi
