@@ -206,6 +206,10 @@ Wi-Fi появится, список загружается сам. Если у 
 
 Автоактивация проверена на эмуляторах ГУ и телефона с сайтом в тестовом режиме. «Купить» с настоящей оплатой, настоящий ГУ и Safari на iPhone не проверялись.
 
+### Возврат с Кокпита
+
+Если Кокпит не подошёл, GWM Install можно вернуть на ГУ с телефона, без компьютера и без нового подключения телефона по QR. Подключённые телефоны и разрешённые приложения GWM Install заберёт у Кокпита, а Кокпит удалит. Настройки и сценарии Кокпита пропадут, а приложения, которые он заменил, нужно будет поставить заново из каталога. Возврат работает с Кокпитом 1.2.1 и новее. Пошаговая инструкция: [Вернуться с Кокпита на GWM Install](COCKPIT-ROLLBACK.md).
+
 ### Приложения ГУ обновляют сами себя
 
 Приложения на самом ГУ могут просить менеджер обновить их. Владелец один раз разрешает это
@@ -280,13 +284,25 @@ Tank 300: работают. Пока на ГУ включён «peripheral», ф
 ## Версии
 
 <!-- versions -->
-Актуальная версия — **0.4.3** от 01.12.2026: [gwm-install-hu-0.4.3.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.3/gwm-install-hu-0.4.3.apk), [gwm-install-lite-0.4.3.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.3/gwm-install-lite-0.4.3.apk), [gwm-install-phone-0.4.3.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.3/gwm-install-phone-0.4.3.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/gwm-install-v0.4.3).
+Актуальная версия — **0.4.4** от 10.12.2026: [gwm-install-hu-0.4.4.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.4/gwm-install-hu-0.4.4.apk), [gwm-install-lite-0.4.4.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.4/gwm-install-lite-0.4.4.apk), [gwm-install-phone-0.4.4.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.4/gwm-install-phone-0.4.4.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/gwm-install-v0.4.4).
+
+- Возврат с Кокпита. Клиент ставит на ГУ приёмник GWM Install через приёмник Кокпита. Затем GWM Install забирает у Кокпита подключённые телефоны, разрешённые приложения и сертификат, удаляет Кокпит и занимает его место. Телефон не нужно подключать заново: QR не нужен. Пошаговая инструкция: [Вернуться с Кокпита на GWM Install](https://github.com/theKomix/gwm-apps/blob/main/gwm-install/COCKPIT-ROLLBACK.md).
+- Перед удалением Кокпита GWM Install спрашивает на экране ГУ: «Заменить Кокпит на GWM Install?». Ответ нужен в течение двух минут. «Отмена» или молчание оставляют Кокпит на месте; вопрос повторится при следующем запуске Кокпита.
+- Настройки и сценарии Кокпита при возврате пропадают, а приложения, которые Кокпит заменил, нужно поставить заново через «Каталог gwm-apps». Сценарии можно заранее сохранить файлом на телефон.
+- В клиенте при Кокпите появилась строка «Вернуться на GWM Install». При установке GWM Install на ГУ с Кокпитом клиент сначала просит подтверждение на телефоне и после замены показывает «Менеджер заменён».
+
+Предыдущие версии:
+
+<details>
+<summary>0.4.3 от 01.12.2026</summary>
 
 - Клиент видит обновление Кокпита. Раньше «Каталог gwm-apps» молчал, если на ГУ стояла `1.0.0rc6`, а в витрине лежала `1.0.0`. Теперь в списке «Обновления» появляется строка «Кокпит 1.0.0rc6 → 1.0.0» с кнопкой «Обновить», и «Обновить все» тоже ставит Кокпит.
 - Кокпит обновляется так же, как остальные приложения. На время обновления он перезапускает свой приёмник, и клиент ждёт его до двух минут, а затем показывает «Менеджер обновлён».
 - Прежняя карточка «Кокпит · обновляется отдельно» убрана.
 
-Предыдущие версии:
+[gwm-install-hu-0.4.3.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.3/gwm-install-hu-0.4.3.apk), [gwm-install-lite-0.4.3.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.3/gwm-install-lite-0.4.3.apk), [gwm-install-phone-0.4.3.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.3/gwm-install-phone-0.4.3.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/gwm-install-v0.4.3).
+
+</details>
 
 <details>
 <summary>0.4.2 от 01.12.2026</summary>
