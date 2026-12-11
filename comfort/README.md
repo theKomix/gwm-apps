@@ -156,7 +156,14 @@ Dargo со штатной прошивкой.
 ## Версии
 
 <!-- versions -->
-Актуальная версия — **1.1.0** от 11.12.2026: [comfort-1.1.0.apk](https://github.com/theKomix/gwm-apps/releases/download/comfort-v1.1.0/comfort-1.1.0.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/comfort-v1.1.0).
+Актуальная версия — **1.1.1** от 11.12.2026: [comfort-1.1.1.apk](https://github.com/theKomix/gwm-apps/releases/download/comfort-v1.1.1/comfort-1.1.1.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/comfort-v1.1.1).
+
+- Исправили вёрстку «Паузы» в редакторе сценария: кнопка «+» у секунд больше не обрезается краем карточки.
+
+Предыдущие версии:
+
+<details>
+<summary>1.1.0 от 11.12.2026</summary>
 
 - Лучше работает с iPhone и CarPlay. Comfort больше не отключает телефон от Bluetooth лишними просьбами. Пока работает CarPlay, он ничего не просит. Если связь с iPhone при загрузке ГУ не поднялась, он перезапускает её один раз за загрузку и просит CarPlay.
 - Раздача Wi-Fi с iPhone. Пока ГУ подключено к раздаче телефона, Comfort CarPlay не запускает и Wi-Fi не выключает. Когда ГУ выходит из этой сети, через 10 секунд CarPlay запускается.
@@ -167,7 +174,9 @@ Dargo со штатной прошивкой.
 - Условие «Освещённость по GPS» теперь называется «День/Ночь по GPS», значения «День» и «Ночь».
 - Сценарий «Bluetooth: включить» не срабатывает, пока ГУ засыпает: система включит Bluetooth сама при пробуждении.
 
-Предыдущие версии:
+[comfort-1.1.0.apk](https://github.com/theKomix/gwm-apps/releases/download/comfort-v1.1.0/comfort-1.1.0.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/comfort-v1.1.0).
+
+</details>
 
 <details>
 <summary>1.0.1 от 30.11.2026</summary>
