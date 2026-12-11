@@ -156,11 +156,20 @@ Dargo со штатной прошивкой.
 ## Версии
 
 <!-- versions -->
-Актуальная версия — **1.1.1** от 11.12.2026: [comfort-1.1.1.apk](https://github.com/theKomix/gwm-apps/releases/download/comfort-v1.1.1/comfort-1.1.1.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/comfort-v1.1.1).
+Актуальная версия — **1.1.2** от 11.12.2026: [comfort-1.1.2.apk](https://github.com/theKomix/gwm-apps/releases/download/comfort-v1.1.2/comfort-1.1.2.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/comfort-v1.1.2).
+
+- У «Паузы» минуты снова можно уменьшить до 0. Если при этом секунд нет, они сами становятся 1: паузы короче секунды не бывает.
+
+Предыдущие версии:
+
+<details>
+<summary>1.1.1 от 11.12.2026</summary>
 
 - Исправили вёрстку «Паузы» в редакторе сценария: кнопка «+» у секунд больше не обрезается краем карточки.
 
-Предыдущие версии:
+[comfort-1.1.1.apk](https://github.com/theKomix/gwm-apps/releases/download/comfort-v1.1.1/comfort-1.1.1.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/comfort-v1.1.1).
+
+</details>
 
 <details>
 <summary>1.1.0 от 11.12.2026</summary>
