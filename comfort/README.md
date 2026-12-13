@@ -156,11 +156,21 @@ Dargo со штатной прошивкой.
 ## Версии
 
 <!-- versions -->
-Актуальная версия — **1.1.2** от 11.12.2026: [comfort-1.1.2.apk](https://github.com/theKomix/gwm-apps/releases/download/comfort-v1.1.2/comfort-1.1.2.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/comfort-v1.1.2).
+Актуальная версия — **1.1.3** от 13.12.2026: [comfort-1.1.3.apk](https://github.com/theKomix/gwm-apps/releases/download/comfort-v1.1.3/comfort-1.1.3.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/comfort-v1.1.3).
+
+- Comfort меньше занимает память и процессор ГУ. Экран «Логи» больше не задерживает интерфейс, значки в выборе приложения для запуска занимают меньше памяти, журнал и очередь событий не растут без предела.
+- Новых функций нет.
+
+Предыдущие версии:
+
+<details>
+<summary>1.1.2 от 11.12.2026</summary>
 
 - У «Паузы» минуты снова можно уменьшить до 0. Если при этом секунд нет, они сами становятся 1: паузы короче секунды не бывает.
 
-Предыдущие версии:
+[comfort-1.1.2.apk](https://github.com/theKomix/gwm-apps/releases/download/comfort-v1.1.2/comfort-1.1.2.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/comfort-v1.1.2).
+
+</details>
 
 <details>
 <summary>1.1.1 от 11.12.2026</summary>
