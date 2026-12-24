@@ -156,12 +156,20 @@ Dargo со штатной прошивкой.
 ## Версии
 
 <!-- versions -->
-Актуальная версия — **1.1.4** от 13.12.2026: [comfort-1.1.4.apk](https://github.com/theKomix/gwm-apps/releases/download/comfort-v1.1.4/comfort-1.1.4.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/comfort-v1.1.4).
+Актуальная версия — **1.1.5** от 24.12.2026: [comfort-1.1.5.apk](https://github.com/theKomix/gwm-apps/releases/download/comfort-v1.1.5/comfort-1.1.5.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/comfort-v1.1.5).
+
+
+Предыдущие версии:
+
+<details>
+<summary>1.1.4 от 13.12.2026</summary>
 
 - Если машину завели удалённо, сценарии «по условию», например «Яркость днём», теперь срабатывают, когда вы садитесь за руль. Раньше в удалённом режиме ГУ принимало не все настройки, яркость оставалась прежней, а когда водитель садился, условия не менялись, и сценарий не повторялся. Теперь при выходе из удалённого режима такие сценарии проверяются заново и запускаются сразу, без паузы в три минуты.
 - Сценарии с условием «идёт удалённый запуск» заново не запускаются.
 
-Предыдущие версии:
+[comfort-1.1.4.apk](https://github.com/theKomix/gwm-apps/releases/download/comfort-v1.1.4/comfort-1.1.4.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/comfort-v1.1.4).
+
+</details>
 
 <details>
 <summary>1.1.3 от 13.12.2026</summary>
