@@ -66,8 +66,12 @@ def notes(body):
             items.append(l)
         elif l.startswith("  ") and items:
             items[-1] += "\n" + l
-        elif l.strip():
+        elif l.startswith("#### "):
+            continue  # подзаголовки внутри версии («Изменено», «Исправлено»)
+        elif l.startswith("### "):
             break
+        elif l.strip() and items:
+            break  # абзац после списка; абзац до списка пропускается
     return items
 
 
