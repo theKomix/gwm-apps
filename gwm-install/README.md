@@ -208,7 +208,7 @@ Wi-Fi появится, список загружается сам. Если у 
 
 ### Возврат с Кокпита
 
-Если Кокпит не подошёл, GWM Install можно вернуть на ГУ с телефона, без компьютера и без нового подключения телефона по QR. Подключённые телефоны и разрешённые приложения GWM Install заберёт у Кокпита, а Кокпит удалит. Настройки и сценарии Кокпита пропадут, а приложения, которые он заменил, нужно будет поставить заново из каталога. Возврат работает с Кокпитом 1.2.1 и новее. Пошаговая инструкция: [Вернуться с Кокпита на GWM Install](COCKPIT-ROLLBACK.md).
+Если Кокпит не подошёл, его можно заменить на GWM Install с телефона, по Wi-Fi и без компьютера. Кокпит 1.5.0 или новее перед удалением сам отменяет почти все свои изменения на ГУ и возвращает штатные приложения. Кокпит версий от 1.2.1 до 1.4.3 GWM Install удаляет сам, и изменения Кокпита остаются на ГУ. Подключённые телефоны переходят к GWM Install. Настройки и сценарии Кокпита пропадут, а приложения, которые он заменил, нужно будет установить заново из каталога. Что ещё останется и что делать по шагам: [Вернуться с Кокпита на GWM Install](COCKPIT-ROLLBACK.md).
 
 ### Приложения ГУ обновляют сами себя
 
@@ -284,14 +284,25 @@ Tank 300: работают. Пока на ГУ включён «peripheral», ф
 ## Версии
 
 <!-- versions -->
-Актуальная версия — **0.4.4** от 10.12.2026: [gwm-install-hu-0.4.4.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.4/gwm-install-hu-0.4.4.apk), [gwm-install-lite-0.4.4.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.4/gwm-install-lite-0.4.4.apk), [gwm-install-phone-0.4.4.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.4/gwm-install-phone-0.4.4.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/gwm-install-v0.4.4).
+Актуальная версия — **0.4.5** от 28.12.2026: [gwm-install-hu-0.4.5.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.5/gwm-install-hu-0.4.5.apk), [gwm-install-lite-0.4.5.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.5/gwm-install-lite-0.4.5.apk), [gwm-install-phone-0.4.5.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.5/gwm-install-phone-0.4.5.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/gwm-install-v0.4.5).
+
+- При возврате Кокпит отменяет почти все свои изменения на ГУ; что останется, перечислено в инструкции. Штатный плеер снова видит флешку, кнопки климата открывают штатное окно, вместо приложений с патчами возвращаются штатные. Нужен Кокпит 1.5.0 или новее. Более старый, начиная с 1.2.1, заменяется как раньше, и его изменения остаются. Пошаговая инструкция: [Вернуться с Кокпита на GWM Install](https://github.com/theKomix/gwm-apps/blob/main/gwm-install/COCKPIT-ROLLBACK.md).
+- Замену можно продолжить после перезагрузки ГУ. Она нужна, если Кокпит ставил патчи. Подключённые телефоны при этом сохраняются, сканировать QR ещё раз не нужно.
+- Если замена не закончилась, ГУ и телефон говорят об этом и подсказывают, что делать. На ГУ есть кнопка, чтобы продолжить.
+
+Предыдущие версии:
+
+<details>
+<summary>0.4.4 от 10.12.2026</summary>
 
 - Возврат с Кокпита. Клиент ставит на ГУ приёмник GWM Install через приёмник Кокпита. Затем GWM Install забирает у Кокпита подключённые телефоны, разрешённые приложения и сертификат, удаляет Кокпит и занимает его место. Телефон не нужно подключать заново: QR не нужен. Пошаговая инструкция: [Вернуться с Кокпита на GWM Install](https://github.com/theKomix/gwm-apps/blob/main/gwm-install/COCKPIT-ROLLBACK.md).
 - Перед удалением Кокпита GWM Install спрашивает на экране ГУ: «Заменить Кокпит на GWM Install?». Ответ нужен в течение двух минут. «Отмена» или молчание оставляют Кокпит на месте; вопрос повторится при следующем запуске Кокпита.
 - Настройки и сценарии Кокпита при возврате пропадают, а приложения, которые Кокпит заменил, нужно поставить заново через «Каталог gwm-apps».
 - В клиенте при Кокпите появилась строка «Вернуться на GWM Install». При установке GWM Install на ГУ с Кокпитом клиент сначала просит подтверждение на телефоне и после замены показывает «Менеджер заменён».
 
-Предыдущие версии:
+[gwm-install-hu-0.4.4.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.4/gwm-install-hu-0.4.4.apk), [gwm-install-lite-0.4.4.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.4/gwm-install-lite-0.4.4.apk), [gwm-install-phone-0.4.4.apk](https://github.com/theKomix/gwm-apps/releases/download/gwm-install-v0.4.4/gwm-install-phone-0.4.4.apk), [описание релиза](https://github.com/theKomix/gwm-apps/releases/tag/gwm-install-v0.4.4).
+
+</details>
 
 <details>
 <summary>0.4.3 от 01.12.2026</summary>
